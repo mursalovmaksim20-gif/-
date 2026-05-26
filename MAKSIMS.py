@@ -111,7 +111,7 @@ def main():
                 puzzle_note()
                 note_read = True
             else:
-                slow_print("\nТы уже читал записку. Ничего нового.")
+                slow_print("\nТы уже читал записку. Ничего такого нового нет.")
         elif choice == "4":  # Осмотреть куб
             if not cube_solved:
                 cube_solved = puzzle_cube()
